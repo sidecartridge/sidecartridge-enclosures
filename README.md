@@ -13,13 +13,13 @@ the STL files exported from it, ready to slice and print.
 | [`acsi2stm-compact`](acsi2stm-compact/README.md) | [ACSI2STM](https://sidecartridge.com/products/acsi2stm-atari-st/) Compact enclosure, plus a 3 mm lid variant | v1.0.0 | [Printables](https://www.printables.com/model/1679552-acsi2stm-compact-enclosure) |
 | [`acsi2stm-megast-backplate`](acsi2stm-megast-backplate/README.md) | Backplate to mount the [ACSI2STM](https://sidecartridge.com/products/acsi2stm-atari-st/) in a Mega ST | v1.0.0 | — |
 | [`acsi2stm-mini`](acsi2stm-mini/README.md) | [ACSI2STM Mini](https://sidecartridge.com/products/acsi2stm-mini-atari-st/) enclosure | v1.0.0 | [Printables](https://www.printables.com/model/1554968-acsi2stm-mini-enclosure) |
-| [`DB192IDC20`](DB192IDC20/README.md) | DB19 to IDC20 adapter enclosure | — | In the folder |
+| [`DB192IDC20`](DB192IDC20/README.md) | [DB19 to IDC20 adapter](https://sidecartridge.com/products/db19-idc20-adapter-atari-st/) enclosure | — | In the folder |
 | [`external-usb-c-pd-psu`](external-usb-c-pd-psu/README.md) | [External USB-C PD PSU](https://sidecartridge.com/products/external-usb-c-pd-psu-atari-st/) enclosure | v1.0.0 | — |
 | [`internal-usb-c-psu`](internal-usb-c-psu/README.md) | Covers for the AC power switch and rocket switch openings when the [Internal USB-C PSU](https://sidecartridge.com/products/usb-c-pd-psu-atari-st/) is fitted | v1.0.0 | — |
 | [`multidevice`](multidevice/README.md) | [Multi-device](https://sidecartridge.com/products/sidecartridge-multidevice-atari-st/) v3.3.0 case, with SELECT and RESET button caps | v1.0.0 | [Docs](https://docs.sidecartridge.com/sidecartridge-multidevice/cases/) |
-| [`souffle-keyboard-emulator`](souffle-keyboard-emulator/README.md) | Souffle keyboard emulator enclosure | v1.0.0 | In the folder |
+| [`souffle-keyboard-emulator`](souffle-keyboard-emulator/README.md) | [Souffle keyboard emulator](https://sidecartridge.com/products/sidecartridge-souffle-mega-st/) enclosure | v1.0.0 | In the folder |
 | [`st2vga`](st2vga/README.md) | [ST2VGA](https://sidecartridge.com/products/st2vga-atari-st/) enclosure | v1.0.0 | [Printables](https://www.printables.com/model/1409863-st2vga-enclosure-sidecartridge) |
-| [`st2vga-enhanced`](st2vga-enhanced/README.md) | ST2VGA Enhanced enclosure | v2.0.0 | [Printables](https://www.printables.com/model/1689407-st2vga-enhanced-enclosure-sidecartridge) |
+| [`st2vga-enhanced`](st2vga-enhanced/README.md) | [ST2VGA Enhanced](https://sidecartridge.com/products/st2vga-enhanced-atari-st/) enclosure | v2.0.0 | [Printables](https://www.printables.com/model/1689407-st2vga-enhanced-enclosure-sidecartridge) |
 
 Each folder's `README.md` lists its files, and `revision.txt` holds the revision of the design.
 

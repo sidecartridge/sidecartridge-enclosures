@@ -1,6 +1,6 @@
 # Souffle Keyboard Emulator FreeCAD design files
 
-This folder contains the FreeCAD source files for the Souffle Keyboard Emulator enclosure.
+This folder contains the FreeCAD source files for the [Souffle Keyboard Emulator](https://sidecartridge.com/products/sidecartridge-souffle-mega-st/) enclosure.
 
 ## Files
 - `SOUFFLE-IKBD-PARAMETRIC.FCStd`: Main FreeCAD model. Open this to view and edit the enclosure design.

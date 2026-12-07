@@ -2,7 +2,7 @@
 
 ![ST2VGA](https://sidecartridge.com/assets/images/products/st2vga/ST2VGA-FRONT.png)
 
-This folder contains the FreeCAD source files for the ST2VGA Enhanced enclosure.
+This folder contains the FreeCAD source files for the [ST2VGA Enhanced](https://sidecartridge.com/products/st2vga-enhanced-atari-st/) enclosure.
 
 ## Files
 - `ST2VGA-ENHANCED.FCStd`: Main FreeCAD model. Open this to view and edit the enclosure design.

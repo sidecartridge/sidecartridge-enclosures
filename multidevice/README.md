@@ -2,6 +2,8 @@
 
 ![Multidevice](https://docs.sidecartridge.com/sidecartridge-multidevice/assets/images/BOARD-3.1-PICOW-PERSPECTIVE.png)
 
+This folder contains the FreeCAD source files for the [Multi-device](https://sidecartridge.com/products/sidecartridge-multidevice-atari-st/) enclosure.
+
 ## Files
 - `MULTIDEVICE-V3.3.0-PARAMETRIC.FCStd`: Main parametric FreeCAD model. Open this to view and edit the enclosure design.
 - `MULTIDEVICE-V3.3.0-case-base.stl`: STL mesh for the enclosure base.

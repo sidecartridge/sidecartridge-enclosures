@@ -1,6 +1,6 @@
 # Internal USB-C PSU FreeCAD design files
 
-This folder contains the FreeCAD source files for the Internal USB-C PSU enclosure.
+This folder contains the FreeCAD source files for the [Internal USB-C PSU](https://sidecartridge.com/products/usb-c-pd-psu-atari-st/) enclosure.
 
 These are the design files to close the AC power switch and the rocket switch openings when the Internal USB-C PSU board is installed inside an Atari ST computer.
 

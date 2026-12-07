@@ -1,6 +1,6 @@
 # DB19 to IDC20 adapter FreeCAD design files
 
-This folder contains the FreeCAD source files for the DB19 to IDC20 adapter enclosure.
+This folder contains the FreeCAD source files for the [DB19 to IDC20 adapter](https://sidecartridge.com/products/db19-idc20-adapter-atari-st/) enclosure.
 
 ## Files
 - `DB192IDC20.FCStd`: Main parametric FreeCAD model. Open this to view and edit the enclosure design.

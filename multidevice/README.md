@@ -24,5 +24,6 @@ Optional but recommended:
 
 ## STL Files
 
-- Check web page in the docs: https://docs.sidecartridge.com/sidecartridge-multidevice/cases/
+- Printable STL files are located [here](https://www.printables.com/model/1945811-sidecartridge-multi-device-enclosure-official).
+- More cases in the docs: https://docs.sidecartridge.com/sidecartridge-multidevice/cases/
 

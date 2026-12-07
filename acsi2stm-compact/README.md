@@ -8,6 +8,8 @@ This folder contains the FreeCAD source files for the [ACSI2STM Compact](https:/
 - `acsi2stm-compact-castillian.FCStd`: Main parametric FreeCAD model. Open this to view and edit the enclosure design.
 - `acsi2stm-compact-castillian-BASE_BODY.stl`: STL mesh for the enclosure base.
 - `acsi2stm-compact-castillian-LID_BODY.stl`: STL mesh for the enclosure lid.
+- `ACSI2STM-LID-3mm.FCStd`: FreeCAD model of the 3 mm lid variant.
+- `ACSI2STM-LID-3mm-LID_BODY.stl`: STL mesh for the 3 mm lid variant.
 - `revision.txt`: Revision identifier for this design set.
 
 

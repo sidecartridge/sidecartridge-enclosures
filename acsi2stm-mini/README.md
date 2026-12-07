@@ -6,6 +6,9 @@ This folder contains the FreeCAD source files for the [ACSI2STM Mini](https://si
 
 ## Files
 - `ACSI2STM-MINI-PARAMETRIC.FCStd`: Main parametric FreeCAD model. Open this to view and edit the enclosure design.
+- `ACSI2STM-MINI-PARAMETRIC-case-base.stl`: STL mesh for the enclosure base.
+- `ACSI2STM-MINI-PARAMETRIC-case-lid.stl`: STL mesh for the enclosure lid.
+- `ACSI2STM-MINI-PARAMETRIC-case-lid_3.7mmhole.stl`: STL mesh for the enclosure lid, variant with a 3.7 mm hole.
 - `revision.txt`: Revision identifier for this design set.
 
 ## STL Files

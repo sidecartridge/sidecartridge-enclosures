@@ -28,16 +28,16 @@ One folder per product. Each usually holds:
 | --- | --- |
 | `acsi2stm-compact/` | ACSI2STM Compact (also a 3 mm lid variant, `ACSI2STM-LID-3mm.FCStd`) |
 | `acsi2stm-mini/` | ACSI2STM Mini (lid variant with a 3.7 mm hole) |
-| `acsi2stm-megast-backplate/` | Mega ST backplate for the ACSI2STM (no README yet) |
-| `DB192IDC20/` | DB19-to-IDC20 adapter (README links still empty) |
+| `acsi2stm-megast-backplate/` | Mega ST backplate for the ACSI2STM |
+| `DB192IDC20/` | DB19-to-IDC20 adapter |
 | `external-usb-c-pd-psu/` | External USB-C PD PSU |
 | `internal-usb-c-psu/` | Covers for the AC/rocket-switch openings when the internal USB-C PSU is fitted |
 | `multidevice/` | Multi-device v3.3.0 case, plus SELECT and RESET button caps |
 | `souffle-keyboard-emulator/` | Souffle IKBD keyboard emulator |
 | `st2vga/`, `st2vga-enhanced/` | ST2VGA and ST2VGA Enhanced (`revision.txt` v2.0.0) |
-| `logos/` | SidecarTridge logo inlays (20 mm and 40 mm, 2 mm thick) |
+| `logos/` | SidecarTridge logo inlays (20 mm and 40 mm, 2 mm thick). Gitignored: local only, never commit it |
 
-The top-level `README.md` lists the projects; not every folder is listed there yet.
+The top-level `README.md` lists every project folder (except `logos/`); keep it in sync.
 
 ## Working with FreeCAD files
 
@@ -66,8 +66,9 @@ The top-level `README.md` lists the projects; not every folder is listed there y
 
 - **STLs are generated, not edited.** Never modify an STL directly; change the `.FCStd` and
   re-export.
-- Whether an STL is committed varies by folder (some are tracked, most are published on
-  Printables instead). Don't add or remove STLs from git without asking.
+- **Commit every `.FCStd` and every exported STL** (except under the gitignored `logos/`). A
+  README may link to the STLs in its folder, and those links only work on GitHub if the STLs
+  are committed. Printables and the docs site host copies too; they don't replace the ones here.
 - Fit and tolerances (lid clearances, connector openings, button holes) are tuned by printing
   and test-fitting on real hardware. Don't "correct" a value that looks odd; ask first.
 - Bump `revision.txt` only when asked, or when a change alters what the user prints.

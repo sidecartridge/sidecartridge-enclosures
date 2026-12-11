@@ -28,7 +28,7 @@ One folder per product. Each usually holds:
 | --- | --- |
 | `acsi2stm-compact/` | ACSI2STM Compact (also a 3 mm lid variant, `ACSI2STM-LID-3mm.FCStd`) |
 | `acsi2stm-mini/` | ACSI2STM Mini (lid variant with a 3.7 mm hole) |
-| `acsi2stm-megast-backplate/` | Mega ST backplate for the ACSI2STM |
+| `acsi2stm-megast-backplate/` | Mega ST backplate, an add-on for the ACSI2STM Compact (not a product) |
 | `DB192IDC20/` | DB19-to-IDC20 adapter |
 | `external-usb-c-pd-psu/` | External USB-C PD PSU |
 | `internal-usb-c-psu/` | Covers for the AC/rocket-switch openings when the internal USB-C PSU is fitted |
